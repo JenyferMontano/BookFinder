@@ -1,0 +1,42 @@
+# Gradle files
+.gradle/
+build/
+
+# IntelliJ IDEA files
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Android Studio files
+captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+
+# Android App bundles and APKs
+*.apk
+*.apks
+*.aab
+
+# Key files (sensitive)
+*.jks
+*.keystore
+*.p12
+*.key
+*.pem
+
+# Log files
+*.log
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# Gradle Wrapper (Optional, but usually kept. Removing it requires everyone to have gradle installed)
+# !gradle/wrapper/gradle-wrapper.jar
+# !gradle/wrapper/gradle-wrapper.properties
+
+# Kotlin files
+.kotlin/
